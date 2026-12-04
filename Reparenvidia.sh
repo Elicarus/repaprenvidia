@@ -8,4 +8,6 @@ sudo apt install nvidia-driver-620-open -y
 
 dkms status
 
+source ~/.bashrc
+
 nvidia-smi
